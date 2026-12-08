@@ -10,6 +10,7 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/static/v1?label=Python&message=3.11%2B&color=3776AB&logo=python&logoColor=white" alt="Python 3.11+" /></a>
   <a href="https://earthengine.google.com/"><img src="https://img.shields.io/static/v1?label=GEE&message=Sentinel-1%20SAR&color=4285F4&logo=googleearthengine&logoColor=white" alt="Google Earth Engine" /></a>
   <a href="https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/CITATION.cff"><img src="https://img.shields.io/static/v1?label=Citation&message=CITATION.cff&color=A6CE39" alt="Citation Ready" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24974336"><img src="https://zenodo.org/badge/github/1488408489.svg" alt="DOI"></a>
 </p>
 
 [Overview](#overview) •
