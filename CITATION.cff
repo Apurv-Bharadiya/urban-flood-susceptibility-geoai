@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or framework in your research, please cite it as below."
+title: "Urban Flood Susceptibility GeoAI Framework"
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai"
+authors:
+  - family-names: "Bharadiya"
+    given-names: "Apurv"
+    orcid: "https://orcid.org/0009-0009-1556-0899"
+    affiliation: "L.D. College of Engineering, Ahmedabad"
+keywords:
+  - GeoAI
+  - Urban Flood Susceptibility
+  - Spatial Block Cross-Validation
+  - Sentinel-1 SAR
+  - Water Resources Engineering
+license: MIT
