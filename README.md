@@ -11,6 +11,7 @@
   <a href="https://earthengine.google.com/"><img src="https://img.shields.io/static/v1?label=GEE&message=Sentinel-1%20SAR&color=4285F4&logo=googleearthengine&logoColor=white" alt="Google Earth Engine" /></a>
   <a href="https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/CITATION.cff"><img src="https://img.shields.io/static/v1?label=Citation&message=CITATION.cff&color=A6CE39" alt="Citation Ready" /></a>
   <a href="https://doi.org/10.5281/zenodo.24974336"><img src="https://zenodo.org/badge/github/1488408489.svg" alt="DOI"></a>
+  <a href="https://colab.research.google.com/github/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/notebooks/demo_geoai_pipeline.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a>
 </p>
 
 [Overview](#overview) •
@@ -109,6 +110,10 @@ urban-flood-susceptibility-geoai/
 ```
 
 ## Quick Start
+
+### Interactive Colab Demo & Technical Note (v1.1)
+- **One-Click Google Colab Notebook:** [Launch `demo_geoai_pipeline.ipynb` in Google Colab](https://colab.research.google.com/github/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/notebooks/demo_geoai_pipeline.ipynb) — runs iterative VIF screening, 5-fold 2 km Spatial Block CV, ROC/PR curves, confusion matrix, TreeSHAP explainability, and 5-class susceptibility mapping on the 100% synthetic benchmark.
+- **Technical Note (PDF):** [`docs/Urban_Flood_Susceptibility_GeoAI_Technical_Note.pdf`](docs/Urban_Flood_Susceptibility_GeoAI_Technical_Note.pdf)
 
 ### 1. Clone and install dependencies
 ```bash
