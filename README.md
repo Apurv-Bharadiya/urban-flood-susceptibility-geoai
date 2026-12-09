@@ -12,6 +12,7 @@
   <a href="https://github.com/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/CITATION.cff"><img src="https://img.shields.io/static/v1?label=Citation&message=CITATION.cff&color=A6CE39" alt="Citation Ready" /></a>
   <a href="https://doi.org/10.5281/zenodo.24974336"><img src="https://zenodo.org/badge/github/1488408489.svg" alt="DOI"></a>
   <a href="https://colab.research.google.com/github/Apurv-Bharadiya/urban-flood-susceptibility-geoai/blob/main/notebooks/demo_geoai_pipeline.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25004670"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25004670.svg" alt="Technical Note DOI" /></a>
 </p>
 
 [Overview](#overview) •
